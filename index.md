@@ -27,7 +27,7 @@ Ana ekranda boş bir yere basılı tut → sol üstteki **+** → "Monneyy" → 
 Kayıtları uygulama içinden silebilir, Ayarlar → Çöp kutusu'ndan kalıcı olarak silebilirsin. Uygulamayı silmek tüm verileri kalıcı olarak siler.
 
 ## İletişim
-Bir sorun mu yaşadın ya da önerin mi var? [e-posta adresin] adresine yaz; mümkün olan en kısa sürede dönüş yaparım.
+Bir sorun mu yaşadın ya da önerin mi var? support@gizemcebi.com adresine yaz; mümkün olan en kısa sürede dönüş yaparım.
 
 [Gizlilik Politikası](privacy)
 
@@ -58,6 +58,6 @@ Touch and hold an empty area of the Home Screen → **+** in the top-left → "M
 Delete records inside the app and empty Settings → Trash. Deleting the app permanently removes all data.
 
 ## Contact
-Having a problem or a suggestion? Write to [e-posta adresin] and I'll get back to you as soon as possible.
+Having a problem or a suggestion? Write to support@gizemcebi.com and I'll get back to you as soon as possible.
 
 [Privacy Policy](privacy)
