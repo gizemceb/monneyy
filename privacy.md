@@ -35,7 +35,7 @@ Monneyy hiçbir kullanıcıdan, çocuklar dahil, veri toplamaz.
 Bu politika güncellenirse yeni hali bu sayfada yayınlanır ve yürürlük tarihi değiştirilir.
 
 ## İletişim
-Sorularını [e-posta adresin] adresine yazabilirsin.
+Sorularını support@gizemcebi.com adresine yazabilirsin.
 
 ---
 
@@ -72,4 +72,4 @@ Monneyy doesn't collect data from anyone, including children.
 If this policy changes, the new version will be posted on this page with an updated effective date.
 
 ## Contact
-Questions? Write to [e-posta adresin].
+Questions? Write to support@gizemcebi.com .
